@@ -1,0 +1,20 @@
+[
+  {
+    "nameWithOwner": "onlyPureYogurt/ghostty-discord",
+    "description": "Native macOS Discord Rich Presence for Ghostty. Project, command and editor status, with no Python dependency.",
+    "primaryLanguage": {
+      "name": "Swift"
+    },
+    "stargazerCount": 0,
+    "forkCount": 0
+  },
+  {
+    "nameWithOwner": "onlyPureYogurt/untapped.gg-Wine-auth-fix",
+    "description": "",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "stargazerCount": 0,
+    "forkCount": 0
+  }
+]
